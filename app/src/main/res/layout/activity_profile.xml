@@ -1,0 +1,148 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Full screen background image -->
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/services_bg"
+        android:scaleType="centerCrop"
+        tools:ignore="ContentDescription" />
+
+    <!-- Optional dim overlay -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#80000000" />
+
+    <!-- Scrollable content -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal">
+
+            <!-- Profile Picture -->
+            <ImageView
+                android:id="@+id/ivProfilePic"
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/profile_circle"
+                android:contentDescription="@string/profile_picture"
+                android:scaleType="centerCrop"
+                tools:ignore="ImageContrastCheck" />
+
+            <!-- Page Title -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Student Profile"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/white"
+                android:layout_marginBottom="24dp"
+                tools:ignore="HardcodedText" />
+
+            <!-- Basic Info -->
+            <TextView
+                android:id="@+id/tvName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/name_goutam_gupta"
+                android:textSize="18sp"
+                android:textColor="@android:color/white"
+                android:layout_marginBottom="12dp"/>
+
+            <TextView
+                android:id="@+id/tvCourse"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/course_enrolled_computer_programing"
+                android:textSize="18sp"
+                android:textColor="@android:color/white"
+                android:layout_marginBottom="12dp"/>
+
+            <TextView
+                android:id="@+id/tvJoinDate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/join_date_01_jan_2026"
+                android:textSize="18sp"
+                android:textColor="@android:color/white"
+                android:layout_marginBottom="12dp"/>
+
+            <TextView
+                android:id="@+id/tvProgress"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/course_progress_60"
+                android:textSize="18sp"
+                android:textColor="@android:color/white"
+                android:layout_marginBottom="12dp"/>
+
+            <TextView
+                android:id="@+id/tvCertificateStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/certificate_status_pending"
+                android:textSize="18sp"
+                android:textColor="@android:color/white"
+                android:layout_marginBottom="12dp"/>
+
+            <!-- Additional Info -->
+            <TextView
+                android:id="@+id/tvEmail"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/email_goutamgupta637_gmail_com"
+                android:textSize="18sp"
+                android:textColor="@android:color/white"
+                android:layout_marginBottom="12dp"/>
+
+            <TextView
+                android:id="@+id/tvPhone"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/phone_91_8343957187"
+                android:textSize="18sp"
+                android:textColor="@android:color/white"
+                android:layout_marginBottom="12dp"/>
+
+            <TextView
+                android:id="@+id/tvAddress"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/address_sanctoria_bazar_gt_road_kulti"
+                android:textSize="18sp"
+                android:textColor="@android:color/white"
+                android:layout_marginBottom="12dp"/>
+
+            <TextView
+                android:id="@+id/tvFeesStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/fees_status_paid"
+                android:textSize="18sp"
+                android:textColor="@android:color/white"
+                android:layout_marginBottom="12dp"/>
+
+            <TextView
+                android:id="@+id/tvRemarks"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/remarks_excellent_progress"
+                android:textSize="18sp"
+                android:textColor="@android:color/white"
+                android:layout_marginBottom="12dp"/>
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

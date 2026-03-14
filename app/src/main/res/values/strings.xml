@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App name -->
+    <string name="app_name">gcode</string>
+
+    <!-- Login Screen -->
+    <string name="login_welcome">Welcome to Goutam Computer</string>
+    <string name="hint_user_id">User ID</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_login">Login</string>
+    <string name="toast_empty_fields">Please enter User ID and Password</string>
+    <string name="toast_invalid_credentials">Invalid User ID or Password</string>
+    <string name="toast_login_success">Login Successful</string>
+
+    <!-- Main Dashboard Buttons -->
+    <string name="btn_courses">Courses</string>
+    <string name="btn_services">Services</string>
+    <string name="btn_fees">Fees &amp; Payments</string>
+    <string name="btn_profile">Student Profile</string>
+    <string name="btn_notices">Notices</string>
+    <string name="btn_contact">Contact Us</string>
+    <string name="btn_help">Help &amp; Support</string>
+    <string name="btn_about">About Goutam Computer</string>
+    <string name="btn_settings">Settings</string>
+    <string name="btn_logout">Logout</string>
+
+    <!-- Placeholder Toasts for Features -->
+    <string name="toast_courses">Courses module coming soon</string>
+    <string name="toast_services">Services module coming soon</string>
+    <string name="toast_fees">Fees &amp; Payments coming soon</string>
+    <string name="toast_profile">Student Profile coming soon</string>
+    <string name="toast_notices">Notices &amp; Announcements coming soon</string>
+    <string name="toast_contact">Contact Us page coming soon</string>
+    <string name="toast_help">Help &amp; Support coming soon</string>
+    <string name="toast_about">About Goutam Computer coming soon</string>
+    <string name="toast_settings">Settings coming soon</string>
+
+    <!-- Course Module -->
+    <string name="course_basic_computer">Basic Computer</string>
+    <string name="course_ms_office">MS Office</string>
+    <string name="course_tally">Tally</string>
+    <string name="course_dtp">DTP</string>
+    <string name="course_java">Java</string>
+    <string name="course_python">Python</string>
+    <string name="course_web_design">Web Design</string>
+
+    <!-- Services Module -->
+    <string name="service_laptop_repair">Laptop Repair</string>
+    <string name="service_desktop_repair">Desktop Repair</string>
+    <string name="service_software_install">Software Installation</string>
+    <string name="service_virus_removal">Virus Removal</string>
+    <string name="service_printer_repair">Printer Repair</string>
+    <string name="service_cctv">CCTV Installation</string>
+
+    <!-- Contact Details -->
+    <string name="contact_address">123, Sanctoria Bazaar, City, State</string>
+    <string name="contact_phone">+91–8343957187</string>
+    <string name="contact_email">goutamgupta637@gmail.com</string>
+
+    <!-- Settings -->
+    <string name="settings_change_password">Change Password</string>
+    <string name="settings_theme">App Theme</string>
+    <string name="settings_version">App Version</string>
+    <string name="phone">Phone</string>
+    <string name="address">Address</string>
+    <string name="contact_us">Contact Us</string>
+    <string name="python_programming">Python Programming</string>
+    <string name="java_programming">Java Programming</string>
+    <string name="dtp">DTP</string>
+    <string name="tally">Tally</string>
+    <string name="ms_office">MS Office</string>
+    <string name="basic_computer">Basic Computer</string>
+    <string name="available_courses">Available Courses</string>
+    <string name="fees_amp_payments"><![CDATA[Fees & Payments]]></string>
+    <string name="contact_support">Contact Support</string>
+    <string name="welcome_goutam">Welcome Goutam!</string>
+    <string name="goutam_computer">Goutam Computer</string>
+    <string name="admin_login">Admin Login</string>
+    <string name="reset_username">Reset Username?</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="login">Login</string>
+    <string name="remember_me">Remember Me</string>
+    <string name="password">Password</string>
+    <string name="username">Username</string>
+    <string name="login_to_continue">Login to continue</string>
+    <string name="logo">Logo</string>
+    <string name="background_image">Background Image</string>
+    <string name="settings">⚙️ Settings</string>
+    <string name="services">Services</string>
+    <string name="student_profile">Student Profile</string>
+    <string name="notices">Notices</string>
+    <string name="logout">Logout</string>
+    <string name="help_amp_support"><![CDATA[Help & Support]]></string>
+    <string name="courses">Courses</string>
+    <string name="notices_amp_announcements"><![CDATA[Notices & Announcements]]></string>
+    <string name="remarks_excellent_progress">Remarks: Excellent progress!</string>
+    <string name="course_progress_60">Course Progress: 60%</string>
+    <string name="phone_91_8343957187">Phone: +91 8343957187</string>
+    <string name="name_goutam_gupta">Name: Goutam Gupta</string>
+    <string name="join_date_01_jan_2026">Join Date: 01-Jan-2026</string>
+    <string name="fees_status_paid">Fees Status: Paid</string>
+    <string name="email_goutamgupta637_gmail_com">Email: goutamgupta637@gmail.com</string>
+    <string name="course_enrolled_computer_programing">Course Enrolled: Computer Programing</string>
+    <string name="certificate_status_pending">Certificate Status: Pending</string>
+    <string name="address_sanctoria_bazar_gt_road_kulti">Address: sanctoria Bazar, GT Road, kulti</string>
+    <string name="profile_picture">Profile Picture</string>
+    <string name="succesfully">successfully</string>
+    <string name="verify">Verify</string>
+    <string name="what_is_your_favorite_color">What is your favorite color?</string>
+    <string name="security_question">Security Question</string>
+</resources>

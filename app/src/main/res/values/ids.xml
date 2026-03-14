@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Login Screen -->
+    <item name="etUserId" type="id"/>
+    <item name="etPassword" type="id"/>
+    <item name="btnLogin" type="id"/>
+    <item name="tvWelcome" type="id"/>
+
+    <!-- Main Dashboard -->
+    <item name="btnCourses" type="id"/>
+    <item name="btnServices" type="id"/>
+    <item name="btnFees" type="id"/>
+    <item name="btnProfile" type="id"/>
+    <item name="btnNotices" type="id"/>
+    <item name="btnContact" type="id"/>
+    <item name="btnHelp" type="id"/>
+    <item name="btnAbout" type="id"/>
+    <item name="btnSettings" type="id"/>
+    <item name="btnLogout" type="id"/>
+
+    <!-- Courses Activity -->
+    <item name="recyclerCourses" type="id"/>
+
+    <!-- Services Activity -->
+    <item name="recyclerServices" type="id"/>
+
+    <!-- Fees Activity -->
+    <item name="recyclerFees" type="id"/>
+
+    <!-- Profile Activity -->
+    <item name="tvStudentName" type="id"/>
+    <item name="tvCourse" type="id"/>
+    <item name="tvJoinDate" type="id"/>
+    <item name="tvProgress" type="id"/>
+    <item name="tvCertificateStatus" type="id"/>
+
+    <!-- Notices Activity -->
+    <item name="recyclerNotices" type="id"/>
+
+    <!-- Contact Activity -->
+    <item name="tvAddress" type="id"/>
+    <item name="tvPhone" type="id"/>
+    <item name="tvEmail" type="id"/>
+    <item name="btnCall" type="id"/>
+    <item name="btnWhatsApp" type="id"/>
+    <item name="btnEmail" type="id"/>
+    <item name="btnMaps" type="id"/>
+
+    <!-- Help Activity -->
+    <item name="recyclerHelp" type="id"/>
+
+    <!-- About Activity -->
+    <item name="tvAboutContent" type="id"/>
+
+    <!-- Settings Activity -->
+    <item name="btnChangePassword" type="id"/>
+    <item name="btnAppTheme" type="id"/>
+    <item name="tvAppVersion" type="id"/>
+    <item name="tvResetUsername" type="id">ResetUsername</item>
+    <item name="tvForgotPassword" type="id">ForgotPassword</item>
+</resources>

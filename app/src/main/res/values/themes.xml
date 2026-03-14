@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- LIGHT THEME -->
+    <style name="Theme.GoutamComputer" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+
+        <!-- Primary Colors -->
+        <item name="colorPrimary">@color/primaryColor</item>
+        <item name="colorPrimaryVariant">@color/primaryDarkColor</item>
+        <item name="colorOnPrimary">@color/textWhite</item>
+
+        <!-- Secondary -->
+        <item name="colorSecondary">@color/accentColor</item>
+        <item name="colorOnSecondary">@color/textPrimary</item>
+
+        <!-- Background -->
+        <item name="android:windowBackground">@color/backgroundLight</item>
+        <item name="colorSurface">@color/cardBackground</item>
+        <item name="colorOnSurface">@color/textPrimary</item>
+
+        <!-- Text -->
+        <item name="android:textColorPrimary">@color/textPrimary</item>
+        <item name="android:textColorSecondary">@color/textSecondary</item>
+
+        <!-- Status Bar -->
+        <item name="android:statusBarColor">@color/primaryDarkColor</item>
+
+        <!-- Buttons -->
+        <item name="buttonStyle">@style/Widget.GoutamComputer.Button</item>
+
+    </style>
+
+    <!-- Button Style -->
+    <style name="Widget.GoutamComputer.Button" parent="Widget.MaterialComponents.Button">
+        <item name="android:backgroundTint">@color/buttonPrimary</item>
+        <item name="android:textColor">@color/buttonText</item>
+    </style>
+
+</resources>

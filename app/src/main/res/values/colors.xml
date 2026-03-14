@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Primary branding colors -->
+    <color name="primaryColor">#6200EE</color>
+    <color name="primaryDarkColor">#3700B3</color>
+    <color name="accentColor">#03DAC5</color>
+
+    <!-- Background colors -->
+    <color name="backgroundLight">#FFFFFF</color>
+    <color name="backgroundDark">#121212</color>  <!-- ✅ Dark background -->
+
+    <!-- Text colors -->
+    <color name="textPrimary">#212121</color>
+    <color name="textSecondary">#757575</color>
+    <color name="textWhite">#FFFFFF</color>
+    <color name="textAccent">#03DAC5</color>
+
+    <!-- ✅ Dark mode extra colors -->
+    <color name="darkCardBackground">#1E1E1E</color>
+    <color name="textSecondaryDark">#B0B0B0</color>
+
+    <!-- Buttons -->
+    <color name="buttonPrimary">#6200EE</color>
+    <color name="buttonSecondary">#03DAC5</color>
+    <color name="buttonText">#FFFFFF</color>
+
+    <!-- Card / UI elements -->
+    <color name="cardBackground">#F5F5F5</color>
+    <color name="cardShadow">#BDBDBD</color>
+
+    <!-- Error / Alerts -->
+    <color name="errorColor">#B00020</color>
+    <color name="warningColor">#FFA000</color>
+
+</resources>

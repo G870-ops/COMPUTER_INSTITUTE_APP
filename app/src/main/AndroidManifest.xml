@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.goutamcomputer">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/logo"
+        android:roundIcon="@drawable/logo"
+        android:label="gcode"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.GoutamComputer">
+
+        <!-- 🔐 Login Activity (Launcher) -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true"
+            android:theme="@style/Theme.GoutamComputer">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- 🏠 Main Dashboard -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:theme="@style/Theme.GoutamComputer" />
+
+        <!-- 🔐 Password Features -->
+        <activity android:name=".ResetPasswordActivity" />
+        <activity android:name=".ChangePasswordActivity" />
+
+        <!-- 👤 Username Features -->
+        <activity android:name=".ResetUsernameActivity" />
+        <activity android:name=".ChangeUsernameActivity" />
+
+        <!-- 📚 Other Modules -->
+        <activity android:name=".CoursesActivity" />
+        <activity android:name=".ServicesActivity" />
+        <activity android:name=".FeesActivity" />
+        <activity android:name=".ProfileActivity" />
+        <activity android:name=".NoticesActivity" />
+        <activity android:name=".ContactActivity" />
+        <activity android:name=".HelpActivity" />
+        <activity android:name=".AboutActivity" />
+
+        <!-- ⚙️ Settings (Dark Mode Support) -->
+        <activity
+            android:name=".SettingsActivity"
+            android:configChanges="uiMode" />
+
+        <!-- 👑 Admin Panel -->
+        <activity android:name=".AdminActivity" />
+
+    </application>
+
+</manifest>

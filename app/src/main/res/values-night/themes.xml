@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- DARK THEME -->
+    <style name="Theme.GoutamComputer" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+
+        <!-- Primary Colors -->
+        <item name="colorPrimary">@color/primaryDarkColor</item>
+        <item name="colorPrimaryVariant">@color/primaryColor</item>
+        <item name="colorOnPrimary">@color/textWhite</item>
+
+        <!-- Secondary -->
+        <item name="colorSecondary">@color/accentColor</item>
+        <item name="colorOnSecondary">@color/textWhite</item>
+
+        <!-- Background / Surfaces -->
+        <item name="android:windowBackground">@color/backgroundDark</item>
+        <item name="colorSurface">@color/darkCardBackground</item>
+        <item name="colorOnSurface">@color/textWhite</item>
+
+        <!-- Text -->
+        <item name="android:textColorPrimary">@color/textWhite</item>
+        <item name="android:textColorSecondary">@color/textSecondaryDark</item>
+
+        <!-- Status Bar -->
+        <item name="android:statusBarColor">@color/primaryDarkColor</item>
+
+        <!-- Buttons -->
+        <item name="buttonStyle">@style/Widget.GoutamComputer.Button</item>
+
+    </style>
+
+</resources>

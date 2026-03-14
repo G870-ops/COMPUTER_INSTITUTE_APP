@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/menuCourses"
+        android:title="Courses" />
+
+    <item
+        android:id="@+id/menuServices"
+        android:title="Services" />
+
+    <item
+        android:id="@+id/menuFees"
+        android:title="Fees &amp; Payments" />
+
+    <item
+        android:id="@+id/menuProfile"
+        android:title="Student Profile" />
+
+    <item
+        android:id="@+id/menuNotices"
+        android:title="Notices" />
+
+    <item
+        android:id="@+id/menuContact"
+        android:title="Contact Us" />
+
+    <item
+        android:id="@+id/menuHelp"
+        android:title="Help &amp; Support" />
+
+    <item
+        android:id="@+id/menuAbout"
+        android:title="About Goutam Computer" />
+
+    <item
+        android:id="@+id/menuSettings"
+        android:title="Settings" />
+
+    <item
+        android:id="@+id/menuLogout"
+        android:title="Logout" />
+
+</menu>
